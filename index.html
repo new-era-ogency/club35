@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Club 35</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="https://unpkg.com/@splinetool/viewer@latest/build/spline-viewer.js"></script>
+</head>
+<body class="page-stack">
+  <nav class="site-nav" aria-label="Primary">
+    <a href="#hero" class="site-nav__brand">Club 35</a>
+    <div class="site-nav__links">
+      <a href="#hero" class="is-active" data-section-target="hero" aria-current="page">Home</a>
+      <a href="#events" data-section-target="events">Events</a>
+      <a href="#contact" data-section-target="contact">Contact</a>
+    </div>
+  </nav>
+
+  <aside class="scroll-rail" aria-label="Jump to section">
+    <a href="#hero" class="scroll-rail__dot is-active" data-section-target="hero" aria-label="Home"></a>
+    <a href="#events" class="scroll-rail__dot" data-section-target="events" aria-label="Events"></a>
+    <a href="#contact" class="scroll-rail__dot" data-section-target="contact" aria-label="Contact"></a>
+  </aside>
+
+  <section id="hero" class="stack-panel stack-panel--hero">
+    <div class="hero" aria-label="Club 35 hero">
+      <div class="hero__neon-wrap" aria-hidden="true">
+        <div class="hero__neon hero__neon--cyan"></div>
+        <div class="hero__neon hero__neon--magenta"></div>
+        <div class="hero__neon hero__neon--violet"></div>
+        <div class="hero__neon hero__neon--lime"></div>
+      </div>
+
+      <spline-viewer
+        id="spline-scene"
+        class="hero__viewer"
+        url="https://prod.spline.design/8-m-Tj6E0W8C5oN6/scene.splinecode"
+        loading-anim-type="spinner-small-dark"
+      ></spline-viewer>
+
+      <div class="hero__vignette" aria-hidden="true"></div>
+      <div class="hero__grain" aria-hidden="true"></div>
+
+      <div class="overlay">
+        <div class="overlay__parallax" id="hero-parallax">
+          <div class="overlay__content">
+            <h1 class="overlay__title">CLUB 35</h1>
+            <p class="overlay__subtitle">The heart of Student City</p>
+            <div class="overlay__line" aria-hidden="true"></div>
+            <a href="#contact" class="overlay__cta">Reserve a table</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#events" class="scroll-hint" aria-label="Scroll down to events">
+      <span class="scroll-hint__mouse" aria-hidden="true"></span>
+      <span class="scroll-hint__label">Scroll</span>
+    </a>
+  </section>
+
+  <section id="events" class="stack-panel stack-panel--sheet">
+    <div class="stack-panel__bg" aria-hidden="true"></div>
+    <div class="stack-panel__inner">
+      <main class="page-main">
+        <header class="page-header">
+          <p class="page-kicker">Example schedule</p>
+          <h2 class="page-title">Upcoming nights</h2>
+          <p class="page-lede">Demo content — swap dates and artists for your venue.</p>
+        </header>
+
+        <ul class="event-list">
+          <li class="event-card">
+            <span class="event-card__date">Fri · May 23</span>
+            <h3 class="event-card__title">Neon Pulse · DJ set</h3>
+            <p class="event-card__meta">Doors 22:00 · Main floor</p>
+          </li>
+          <li class="event-card">
+            <span class="event-card__date">Sat · May 24</span>
+            <h3 class="event-card__title">Student Night · -30% bar</h3>
+            <p class="event-card__meta">Doors 21:00 · All areas</p>
+          </li>
+          <li class="event-card">
+            <span class="event-card__date">Thu · May 29</span>
+            <h3 class="event-card__title">Live keys · Late lounge</h3>
+            <p class="event-card__meta">Doors 20:30 · Mezzanine</p>
+          </li>
+        </ul>
+
+        <p class="page-footnote">
+          <a href="#contact" class="text-link">Ask about private bookings →</a>
+        </p>
+      </main>
+    </div>
+  </section>
+
+  <section id="contact" class="stack-panel stack-panel--sheet">
+    <div class="stack-panel__bg stack-panel__bg--dim" aria-hidden="true"></div>
+    <div class="stack-panel__inner">
+      <main class="page-main page-main--narrow">
+        <header class="page-header">
+          <p class="page-kicker">Visit</p>
+          <h2 class="page-title">Contact &amp; reservations</h2>
+          <p class="page-lede">Placeholder details for the demo — replace with your real address and channels.</p>
+        </header>
+
+        <div class="contact-grid">
+          <section class="contact-block contact-block--neon contact-block--cyan">
+            <h3 class="contact-block__title">Address</h3>
+            <p class="contact-block__text">Student City Quarter<br>Example Street 12<br>(demo)</p>
+          </section>
+          <section class="contact-block contact-block--neon contact-block--magenta">
+            <h3 class="contact-block__title">Hours</h3>
+            <p class="contact-block__text">Thu–Sat · 21:00–04:00<br>Sun · special events only</p>
+          </section>
+          <section class="contact-block contact-block--neon contact-block--violet">
+            <h3 class="contact-block__title">Book a table</h3>
+            <p class="contact-block__text">
+              <a href="mailto:hello@club35.demo" class="text-link">hello@club35.demo</a><br>
+              <a href="tel:+10000000000" class="text-link">+1 (000) 000‑0000</a>
+            </p>
+          </section>
+        </div>
+
+        <a href="#events" class="btn-neon">See upcoming events</a>
+      </main>
+
+      <footer class="site-footer">
+        <nav class="site-footer__links" aria-label="Sections">
+          <a href="#hero" data-section-target="hero">Home</a>
+          <a href="#events" data-section-target="events">Events</a>
+          <a href="#contact" data-section-target="contact">Contact</a>
+        </nav>
+        <small>Club 35 · Student City</small>
+      </footer>
+    </div>
+  </section>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
